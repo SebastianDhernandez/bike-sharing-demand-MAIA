@@ -1,8 +1,11 @@
 # Predicting Hourly Bike Rental Demand
 
-Regression study on 17,379 hours of bike-share records, built as the first
-project of *Principios de Machine Learning* (MAIA). The goal is to predict how
-many bikes are rented in a given hour from weather and calendar conditions.
+Regression study on 17,379 hours of bike-share records. The goal is to predict
+how many bikes are rented in a given hour from weather and calendar conditions.
+
+> **Academic context.** This is a coursework exercise, developed as the first
+> project of *Principios de Machine Learning* for the **Maestría en Inteligencia
+> Artificial (MAIA)** at the **Universidad de los Andes**, Bogotá, Colombia.
 
 **🇪🇸 [Versión en español](#-versión-en-español)** — this document is available in full in Spanish below.
 
@@ -247,10 +250,13 @@ MIT. See [`LICENSE`](LICENSE).
 
 # Predicción de la Demanda Horaria de Bicicletas
 
-Estudio de regresión sobre 17.379 horas de registros de bicicletas compartidas,
-desarrollado como primer proyecto de *Principios de Machine Learning* (MAIA). El
-objetivo es predecir cuántas bicicletas se alquilan en una hora determinada a
+Estudio de regresión sobre 17.379 horas de registros de bicicletas compartidas.
+El objetivo es predecir cuántas bicicletas se alquilan en una hora determinada a
 partir de las condiciones meteorológicas y de calendario.
+
+> **Contexto académico.** Este es un ejercicio desarrollado como primer proyecto
+> de *Principios de Machine Learning* para la **Maestría en Inteligencia
+> Artificial (MAIA)** de la **Universidad de los Andes**, Bogotá, Colombia.
 
 **🇬🇧 [English version](#predicting-hourly-bike-rental-demand)**
 

@@ -58,3 +58,27 @@ change how the modelling has to be approached:
    consequences for both the choice of loss and the reading of residuals.
 6. **`temp` and `atemp` measure nearly the same thing** and should be expected
    to be strongly correlated.
+
+## Additional defects found during exploration
+
+Not part of the supplied profiling; discovered in
+[`notebooks/01-exploratory-analysis.ipynb`](../notebooks/01-exploratory-analysis.ipynb)
+and recorded here so the next reader does not have to rediscover them.
+
+7. **`temp` and `atemp` correlate at r = 0.988.** Point 6 understates it. These
+   are not merely "strongly correlated" — they are effectively one column
+   recorded twice, which makes their individual regression coefficients
+   arbitrary.
+8. **`windspeed` is partly fabricated.** Only **30 distinct values** across
+   17,379 rows, of which **2,180 (12.5%) are exactly `0.00`** — a spike far too
+   large to be genuine still air. The column looks discretised upstream with
+   missing readings imputed as zero. Its correlation with the target is +0.09,
+   the weakest of any feature.
+9. **22 rows record `hum` as exactly `0.00`.** True zero relative humidity does
+   not occur in Washington D.C.; this is a failed sensor recorded as a value.
+   Those rows average 34 rentals and are the sole break in an otherwise clean
+   monotonic relationship between humidity and demand.
+10. **`temp` has a non-monotonic relationship with `cnt`.** Mean demand rises
+    from ~42 rentals in the coldest bin to ~331 around 30–34 °C, then *falls* to
+    ~293 in the hottest. Any linear model is structurally unable to represent
+    this.

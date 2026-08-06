@@ -1,0 +1,40 @@
+# --- Personal documents: never commit these ---------------------------------
+# Broad guards, because a stray copy of an ID or bank statement in a public
+# repo is not something you can take back.
+*.pdf
+*cedula*
+*Cédula*
+*certificado*
+*Certificado*
+*hoja de vida*
+*Hoja de vida*
+
+# --- Data --------------------------------------------------------------------
+# Raw data is committed on purpose here (it is public and small, ~1.2 MB).
+# Anything generated is not: it can always be rebuilt from the notebooks.
+data/processed/*
+!data/processed/.gitkeep
+data/interim/
+*.xlsx
+*.xls
+!data/raw/*.csv
+
+# --- Notebook noise ----------------------------------------------------------
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# --- Tooling / OS ------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

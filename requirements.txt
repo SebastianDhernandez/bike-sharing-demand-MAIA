@@ -1,0 +1,8 @@
+# Pinned to the versions this project was actually developed and run with,
+# so the notebooks reproduce rather than "work on my machine".
+pandas==2.3.3
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+scikit-learn==1.3.2
+jupyterlab==4.5.3
